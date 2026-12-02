@@ -1,6 +1,6 @@
 # Mindfulness & Meditation Platform (GUVI project)
 
-Backend mini-project that demonstrates Core Java, JDBC, Servlets, and database design for a mindfulness learning platform. The submission matches the Review-1 rubric (problem understanding, OOP usage, JDBC CRUD, and servlet integration).
+A backend mini-project demonstrating Core Java, JDBC, Servlets, and database design for a mindfulness learning platform. The submission matches the Review-1 rubric (problem understanding, OOP usage, JDBC CRUD, and servlet integration).
 
 ---
 
@@ -11,7 +11,7 @@ Backend mini-project that demonstrates Core Java, JDBC, Servlets, and database d
 | **Problem Statement** | Busy learners struggle to stay consistent with meditation. They need a lightweight backend that stores courses, tracks guided sessions, and generates insights without a heavy UI. |
 | **Solution Approach** | Build a layered Java app. Servlets handle HTTP input, services enforce mindfulness rules, DAOs interact with MySQL through JDBC and PreparedStatement, and models capture the domain language (User, Course, Session). |
 | **Target Users** | Learners needing guided sessions, mindfulness coaches configuring courses, and reviewers who want to see clean Java patterns. |
-| **Key Features** | User registration, scheduling sessions, reflection updates, course catalogue, session history retrieval, and a bootstrap schema for MySQL. |
+| **Key Features** | User registration, session scheduling, reflection updates, course catalogue, session history retrieval, and a MySQL bootstrap schema. |
 
 ### High-level Flow / Architecture
 
@@ -140,14 +140,6 @@ Indexes and FK constraints are defined inside `schema.sql`.
 - Reporting dashboard for mentors.
 
 ---
-
-### 🎆 **Core Development Team**
-
-| Avatar | Contributor | Role | GitHub Profile |
-|--------|-------------|------|----------------|
-| 👨‍💻 | **jagmohan jha ** | JDBC Integration, Servlets, Database Tables | [![GitHub](https://img.shields.io/badge/GitHub-jagmohan--jha-blue?style=flat&logo=github)](https://github.com/jagmohanjha) |
-| ⚙️ | **divyanker** |Project Overview & Core Java Concepts | [![GitHub](https://img.shields.io/badge/GitHub-Divyankar-blue?style=flat&logo=github)](https://github.com/Divyankar7) |
-| 💻 | **Atul Chaudhary** |Environment Setup,Testing,Future Enhancements | [![GitHub](https://img.shields.io/badge/GitHub-Atul--Chaudhary-blue?style=flat&logo=github)](https://github.com/labsilk85-art) |
 
 ## Project Evaluation & Implementation Guidelines
 
